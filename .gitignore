@@ -1,0 +1,30 @@
+# UrbanRoof DDR Generator — .gitignore
+
+# API keys and secrets — NEVER commit these
+.env
+
+# Generated output PDFs (too large for GitHub)
+Main DDR.pdf
+
+# AI analysis cache
+ddr_ai_output.json
+
+# Temp image directories (auto-generated during runtime)
+ddr_tmp_images/
+extracted_images/
+streamlit_tmp/
+
+# Video files
+*.mp4
+*.mov
+*.avi
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS files
+.DS_Store
+Thumbs.db
